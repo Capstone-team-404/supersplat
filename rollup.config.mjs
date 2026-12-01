@@ -55,6 +55,7 @@ const application = {
                     }
                 },
                 { src: 'src/manifest.json' },
+                { src: 'reconstruction/latest.ply', dest: 'scene' },
                 { src: 'static/images', dest: 'static' },
                 { src: 'static/icons', dest: 'static' },
                 { src: 'static/lib', dest: 'static' },
